@@ -59,4 +59,3 @@ The owner's main priorities are:
 - Meeting legal obligations
 - Preventing reputational damage
 
-**Note:** This company is fictional and created for educational purposes only.
